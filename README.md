@@ -1,61 +1,67 @@
-![Yicheng Sun · 橙皮绕成两个对话气泡](assets/yicheng-sun-cover.jpg)
+![Yicheng Sun. An orange peel curls into two speech bubbles.](assets/yicheng-sun-cover.jpg)
 
-# 你好，我是孙逸诚。
+# AI products & evaluation
 
-我做 AI 产品，也为它们设计评测。给小爱设计自动打分规则、给 Cursor 做插件适配、给编程初学者做导师时，我关心的是同一个问题：怎么判断 AI 真的帮上了忙？
+I'm Yicheng. I build AI tools and design ways to test them. Whether I'm working on a voice assistant or a programming tutor, I keep coming back to one question. **How can we tell when the system actually helped the person using it?**
+
+[Selected work](#selected-work)　·　[Experience](#experience)　·　[Tech stack](#tech-stack)　·　[GitHub activity](#github-activity)
+
+## Selected work
+
+### <img src="assets/marks/echo-tavern.svg" width="32" height="32" align="center" alt=""> Echo Tavern
+
+*Solo developer · Zhihu × Second Me Global A2A Hackathon*
+
+What would your past self say about a choice you're facing today? Echo Tavern turns a Zhihu creator's earlier and later writing into two AI personas. Bring a dilemma to their table, listen as they talk it through, and jump in with a question of your own.
+
+The app reached **838 active users** on Second Me. It won **Best A2A Application, Silver** (second overall) and the **Zhihu Users' Choice Award**. [Explore Echo Tavern ↗](https://github.com/maxwell-orange/huiyin_bar)
+
+### <img src="assets/marks/context-mode.svg" width="32" height="32" align="center" alt=""> context-mode
+
+*Core contributor · Cursor integration*
+
+A verbose build log can fill a coding agent's context window. context-mode processes the output in a sandbox so the agent can retrieve just the pieces it needs. I built the Cursor integration, wired up tool-call interception, and helped resolve MCP compatibility and hook registration issues. [Repository ↗](https://github.com/mksglu/context-mode) · [My Cursor integration notes ↗](https://github.com/mksglu/context-mode/issues/485)
+
+### <img src="assets/marks/astramentor.svg" width="32" height="32" align="center" alt=""> AstraMentor
+
+*Founder & core developer · Adaptive learning*
+
+I built a programming tutor that shows learners which concepts to tackle first and how they fit together. They can pause at any concept to ask a question or take a quiz. The tutor uses both that answer and their earlier work to adapt the next explanation, and saves their place between sessions. [Explore AstraMentor ↗](https://github.com/maxwell-orange/AstraMentor-v1)
+
+### <img src="assets/marks/logicvibe.svg" width="32" height="32" align="center" alt=""> LogicVibe
+
+*Visual programming prototype*
+
+Draw a flow, then write “admins only” beside an arrow. LogicVibe gives the model both the sketch and its connections so it can work out which step the rule applies to and generate the corresponding code. [Explore LogicVibe ↗](https://github.com/maxwell-orange/LogicVibe)
+
+## Experience
+
+### <img src="assets/marks/xiaomi.svg" width="30" height="30" align="center" alt=""> Xiaomi · XiaoAI
+
+**Product Management Intern** · Evaluation & Data Team · June–October 2026
+
+A speaker with a screen can show a result. A voice-only speaker has to say enough for the listener to understand it. I designed automated scoring rules for these differences and for requests where users imply what they want. I also ran simulated multi-turn conversations to test whether XiaoAI could follow earlier context and finish a task.
+
+## Tech stack
+
+<p>
+  <img src="assets/stack/languages.svg" width="336" alt="Languages: Python, TypeScript, Go">
+  <img src="assets/stack/frontend.svg" width="336" alt="Frontend: React, Tailwind CSS">
+  <br>
+  <img src="assets/stack/backend-ai.svg" width="336" alt="Backend and AI: FastAPI, TensorFlow, OpenAI, Google">
+  <img src="assets/stack/tooling.svg" width="336" alt="Developer tools: Git, Docker">
+</p>
+
+I’m especially interested in adaptive learning and how agents coordinate their work. I’m also studying graph neural networks. Happy to talk about Python, React, FastAPI, or what it takes to integrate a language model into a product.
+
+## GitHub activity
 
 <details>
-<summary>English introduction</summary>
-
-I'm Yicheng Sun. I build and evaluate AI products. During my product management internship on Xiaomi’s XiaoAI team, I designed scoring rules for voice assistants and tested how they handled multi-turn conversations.
-
-I built **Echo Tavern**, where past and present versions of a Zhihu creator discuss a visitor’s dilemma. It won silver at the Zhihu × Second Me hackathon. I also contributed the Cursor integration to **context-mode** and started **AstraMentor**, a programming tutor that adapts its lessons to what a learner has mastered.
-
-</details>
-
-## 代表作
-
-### 回音酒馆 · Echo Tavern
-
-**如果把同一个人生难题交给几年前的你和今天的你，两人会怎么聊？** 我在知乎 × Second Me 全球 A2A 黑客松独立开发了回音酒馆。它把一位知乎创作者不同时期的文章变成两个 AI 角色。你带着困惑入座，听他们讨论，也可以随时插话。
-
-作品在 Second Me 达到 **838 位活跃用户**，获得**最佳 A2A 应用奖银奖（总排名第二）**和**知乎用户选择奖**。 [查看回音酒馆仓库 ↗](https://github.com/maxwell-orange/huiyin_bar)
-
-### context-mode · AI 编程工具
-
-一份很长的命令输出就能占掉编程助手的大半个上下文。context-mode 先在隔离环境里处理输出，再让助手检索需要的片段。作为核心贡献者，我负责 Cursor 插件适配，接通工具调用拦截与输出处理，也参与了 MCP 兼容性和插件钩子注册问题的修复。 [项目仓库 ↗](https://github.com/mksglu/context-mode) · [我的 Cursor 适配讨论 ↗](https://github.com/mksglu/context-mode/issues/485)
-
-### AstraMentor · 个性化 AI 编程导师
-
-我发起并开发了 AstraMentor，让学习者从「我想学什么」走到「下一步该学什么」。它把学习目标拆成有先后依赖的知识图谱，支持在每个知识点追问和测验。导师会结合本次作答和过往表现调整讲解，学习者下次回来可以接着上次的进度学。 [查看 AstraMentor 仓库 ↗](https://github.com/maxwell-orange/AstraMentor-v1)
-
-### LogicVibe · 草图编程原型
-
-我用这个原型探索一种可视化编程方式。你可以画出流程，在箭头旁写上「只有管理员能进」。模型同时读取草图和图形之间的连接关系，判断这条规则约束的是哪一步，再据此生成代码。 [查看 LogicVibe 仓库 ↗](https://github.com/maxwell-orange/LogicVibe)
-
-## 在小米做 AI 评测
-
-**小爱 Plus · 评测与数据组**　/　产品经理实习　/　2026.06 – 2026.10
-
-有屏音箱可以把结果显示出来，无屏音箱需要用声音交代清楚。同一个请求，怎样才算完成？我负责 IoT 自动打分规则的设计与优化，把设备差异和用户的间接表达纳入判分条件。我也用模拟用户做多轮对话实验，检查助手能否记住前文、持续完成任务。
-
-## 技术栈
-
-| 方向 | 语言与工具 |
-| --- | --- |
-| 编程语言 | `Python` · `TypeScript` · `Go` |
-| 前端开发 | `React` · `Tailwind CSS` |
-| 后端与 AI | `FastAPI` · `TensorFlow` · OpenAI 与 Google 的模型接入 |
-| 开发工具 | `Git` · `Docker` |
-
-我对自适应学习和多智能体协作尤其感兴趣，也在学习图神经网络。欢迎交流 Python、React、FastAPI，以及把大语言模型接入实际产品的经验。
-
-<details>
-<summary>查看 GitHub 贡献轨迹</summary>
+<summary>View my contribution calendar</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maxwell-orange/maxwell-orange/output/github-snake-dark.svg">
-  <img alt="贪吃蛇动画逐格展示我的 GitHub 贡献记录" src="https://raw.githubusercontent.com/maxwell-orange/maxwell-orange/output/github-snake.svg" width="100%">
+  <img alt="A snake traces my GitHub contribution calendar" src="https://raw.githubusercontent.com/maxwell-orange/maxwell-orange/output/github-snake.svg" width="100%">
 </picture>
 
 </details>
