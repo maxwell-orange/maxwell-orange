@@ -1,111 +1,54 @@
-<!-- Header Banner -->
-<div align="center">
-  <img src="header_banner.jpg" alt="Banner" width="100%" />
-</div>
+![Yicheng Sun · 橙皮绕成两个对话气泡](assets/yicheng-sun-cover.jpg)
 
-<div align="center">
-  <a href="https://github.com/maxwell-orange">
-    <img src="https://komarev.com/ghpvc/?username=maxwell-orange&style=flat-square&color=blueviolet&label=Profile+Views" alt="Profile views" />
-  </a>
-</div>
+# 你好，我是孙逸诚。
 
-<br/>
+我在山东财经大学读计算机科学与技术，做 AI 产品，也为它们设计评测。给小爱设计自动打分规则、给 Cursor 做插件适配、给编程初学者做导师时，我关心的是同一个问题：怎么判断 AI 真的帮上了忙？
 
-<!-- Typing Animation Title -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Yicheng+Sun+%F0%9F%91%8B;AI+%26+EdTech+Enthusiast;Multi-Agent+Systems+Builder;Full+Stack+Developer" alt="Typing SVG" />
-</div>
+<details>
+<summary>English introduction</summary>
 
-<br/>
+I'm Yicheng Sun, a computer science undergraduate at Shandong University of Finance and Economics. During my product management internship on Xiaomi’s XiaoAI team, I designed scoring rules for voice assistants and tested how they handled multi-turn conversations.
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Focus-Adaptive%20Learning%20%26%20AI%20Agents-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Based%20In-China-red?style=for-the-badge" />
-</div>
+I built **Echo Tavern**, where past and present versions of a Zhihu creator discuss a visitor’s dilemma. It won silver at the Zhihu × Second Me hackathon. I also contributed the Cursor integration to **context-mode** and started **AstraMentor**, a programming tutor that adapts its lessons to what a learner has mastered.
 
----
+</details>
 
-### 🚀 About Me
+## 代表作
 
-I focus on **Adaptive Learning Systems** and **AI-driven Education Technology**. My goal is to bridge the gap between intelligent tutoring systems and modern LLM capabilities.
+### 回音酒馆 · Echo Tavern
 
-- 🔭 I'm currently working on **[AstraMentor](https://github.com/maxwell-orange/AstraMentor-v1)**, an intelligent tutoring system powered by multi-agent orchestration.
-- 🤖 I built **[Huiyin Bar](https://github.com/maxwell-orange/huiyin_bar)**, an AI-driven multi-agent backend system for music bar recommendations.
-- 🎨 I'm envisioning **[LogicDraw](https://github.com/maxwell-orange/LogicDraw)**, a visual coding platform to resolve ambiguity in prompt-based programming.
-- 🌱 I'm currently learning advanced **Agentic Workflows** and **Graph Neural Networks**.
-- 💬 Ask me about **Python, React, FastAPI, and LLM Integration**.
+**如果把同一个人生难题交给几年前的你和今天的你，两人会怎么聊？** 我在知乎 × Second Me 全球 A2A 黑客松独立开发了回音酒馆。它把一位知乎创作者不同时期的文章变成两个 AI 角色。你带着困惑入座，听他们讨论，也可以随时插话。
 
----
+作品在 Second Me 达到 **838 位活跃用户**，获得**最佳 A2A 应用奖银奖（总排名第二）**和**知乎用户选择奖**。 [查看回音酒馆仓库 ↗](https://github.com/maxwell-orange/huiyin_bar)
 
-### 🛠️ Tech Stack
+### context-mode · AI 编程工具
 
-<div align="center">
+一份很长的命令输出就能占掉编程助手的大半个上下文。context-mode 先在隔离环境里处理输出，再让助手检索需要的片段。作为核心贡献者，我负责 Cursor 插件适配，接通工具调用拦截与输出处理，也参与了 MCP 兼容性和插件钩子注册问题的修复。 [项目仓库 ↗](https://github.com/mksglu/context-mode) · [我的 Cursor 适配讨论 ↗](https://github.com/mksglu/context-mode/issues/485)
 
-**Languages**
+### AstraMentor · 个性化 AI 编程导师
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+我发起并开发了 AstraMentor，让学习者从「我想学什么」走到「下一步该学什么」。它把学习目标拆成有先后依赖的知识图谱，支持在每个知识点追问和测验。导师会结合本次作答和过往表现调整讲解，学习者下次回来可以接着上次的进度学。 [查看 AstraMentor 仓库 ↗](https://github.com/maxwell-orange/AstraMentor-v1)
 
-**Frontend**
+## 在小米做 AI 评测
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+**小爱 Plus · 评测与数据组**　/　产品经理实习　/　2026.06 – 2026.10
 
-**Backend & AI**
+有屏音箱可以把结果显示出来，无屏音箱需要用声音交代清楚。同一个请求，怎样才算完成？我负责 IoT 自动打分规则的设计与优化，把设备差异和用户的间接表达纳入判分条件。我也用模拟用户做多轮对话实验，检查助手能否记住前文、持续完成任务。
 
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=OpenAI&logoColor=white)
-![Google](https://img.shields.io/badge/Google-4285F4?style=for-the-badge&logo=google&logoColor=white)
+## 校园与竞赛
 
-**Tools**
+山东财经大学计算机与人工智能学院 · 计算机科学与技术本科 · 预计 2028 年毕业
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
+- **铜奖** · 2025 年中国大学生程序设计竞赛（CCPC）全国邀请赛（福州）
+- **特等奖** · 山东财经大学计算机程序设计竞赛
+- **二等奖** · TRAE on Campus 黑客松
 
-</div>
+<details>
+<summary>查看 GitHub 贡献轨迹</summary>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maxwell-orange/maxwell-orange/output/github-snake-dark.svg">
+  <img alt="贪吃蛇动画逐格展示我的 GitHub 贡献记录" src="https://raw.githubusercontent.com/maxwell-orange/maxwell-orange/output/github-snake.svg" width="100%">
+</picture>
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=maxwell-orange&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=7C3AED" alt="maxwell-orange's GitHub stats" height="165" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=maxwell-orange&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED" alt="Top Languages" height="165" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=maxwell-orange&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=7C3AED&currStreakLabel=7C3AED" alt="GitHub Streak" />
-</div>
-
----
-
-### 🏆 Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[AstraMentor-v1](https://github.com/maxwell-orange/AstraMentor-v1)** | An adaptive learning platform bridging ITS with LLM agents. | Python, AI |
-| **[Huiyin Bar](https://github.com/maxwell-orange/huiyin_bar)** | AI-driven backend system featuring multi-agent orchestration. | Python, AI |
-| **[LogicDraw](https://github.com/maxwell-orange/LogicDraw)** | A visual logic coding platform for generating backend/frontend code. | TypeScript, React |
-
----
-
-### 🐍 Contribution Snake
-
-<!-- 自动由 GitHub Action 每日生成，支持亮色/暗色主题切换 -->
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maxwell-orange/maxwell-orange/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maxwell-orange/maxwell-orange/output/github-snake.svg" />
-    <img alt="github-contribution-grid-snake" src="https://raw.githubusercontent.com/maxwell-orange/maxwell-orange/output/github-snake.svg" />
-  </picture>
-</div>
-
----
-
-### 📈 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=maxwell-orange&theme=tokyo-night&bg_color=0D1117&color=7C3AED&line=7C3AED&point=FFFFFF&hide_border=true" alt="Activity Graph" />
-</div>
+</details>
