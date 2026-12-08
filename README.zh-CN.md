@@ -1,0 +1,146 @@
+<!-- 顶部语言切换入口 -->
+<p align="right">
+  <sub><a href="https://github.com/maxwell-orange">English</a> &nbsp;|&nbsp; <b>简体中文</b></sub>
+</p>
+
+<!-- 封面主视觉：支持亮色暖纸与暗色深炭版画自动切换 -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/cover-light.png">
+    <img src="assets/cover-light.png" width="100%" alt="Yicheng Sun · 橙皮绕成两个对话气泡">
+  </picture>
+</p>
+
+<!-- 核心宣言与关键实绩数据带 -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/manifesto-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/manifesto-light.svg">
+    <img src="assets/ui/zh/manifesto-light.svg" width="100%" alt="AI 产品与评测 — 你好，我是孙逸诚。我做 AI 产品，也为它们设计评测：怎么判断 AI 真的帮上了忙？">
+  </picture>
+</p>
+
+<!-- 极简杂志目录导航与英文版快速切换 -->
+<p align="center">
+  <a href="#selected-work"><b>01</b> 代表作</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#experience"><b>02</b> 工作经历</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#tech-stack"><b>03</b> 技术栈</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#github-activity"><b>04</b> GitHub 动态</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="https://github.com/maxwell-orange">English ↗</a>
+</p>
+
+<br>
+
+<!-- 01 · 代表作（1 全宽旗舰 + 2 并排核心工程 + 1 全宽可视化原型） -->
+<a id="selected-work"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/section-work-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/section-work-light.svg">
+    <img src="assets/ui/zh/section-work-light.svg" width="100%" alt="01 代表作">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/maxwell-orange/huiyin_bar">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/project-echo-tavern-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/project-echo-tavern-light.svg">
+      <img src="assets/ui/zh/project-echo-tavern-light.svg" width="100%" alt="回音酒馆 · Echo Tavern — 独立开发 · 知乎 × Second Me 全球 A2A 黑客松，838 位活跃用户，获最佳 A2A 应用奖银奖（总排名第二）及知乎用户选择奖。">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mksglu/context-mode"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/project-context-mode-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/project-context-mode-light.svg"><img src="assets/ui/zh/project-context-mode-light.svg" width="49.2%" alt="context-mode — 核心贡献者 · 负责 Cursor 插件适配、工具调用拦截以及 MCP 兼容与钩子注册修复。"></picture></a>&nbsp;&nbsp;<a href="https://github.com/maxwell-orange/AstraMentor-v1"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/project-astramentor-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/project-astramentor-light.svg"><img src="assets/ui/zh/project-astramentor-light.svg" width="49.2%" alt="AstraMentor — 发起人 · 个性化 AI 编程导师，基于知识图谱与学习记录动态调整讲解。"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/maxwell-orange/LogicVibe">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/project-logicvibe-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/project-logicvibe-light.svg">
+      <img src="assets/ui/zh/project-logicvibe-light.svg" width="100%" alt="LogicVibe — 草图可视化编程原型，将流程图与箭头旁注规则自动转化为实现代码。">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub>↳ 开源实践笔记：<a href="https://github.com/mksglu/context-mode/issues/485">我在 context-mode 的 Cursor 插件适配讨论 (#485) ↗</a></sub>
+</p>
+
+<br>
+
+<!-- 02 · 工作经历 -->
+<a id="experience"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/section-experience-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/section-experience-light.svg">
+    <img src="assets/ui/zh/section-experience-light.svg" width="100%" alt="02 工作经历">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/experience-xiaomi-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/experience-xiaomi-light.svg">
+    <img src="assets/ui/zh/experience-xiaomi-light.svg" width="100%" alt="小米 · 小爱 Plus — 产品经理实习，评测与数据组（2026.06 – 2026.10）。负责 IoT 自动打分规则设计与优化以及模拟用户多轮对话评测。">
+  </picture>
+</p>
+
+<br>
+
+<!-- 03 · 技术栈与关注方向 -->
+<a id="tech-stack"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/section-stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/section-stack-light.svg">
+    <img src="assets/ui/zh/section-stack-light.svg" width="100%" alt="03 技术栈">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/tech-stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/tech-stack-light.svg">
+    <img src="assets/ui/zh/tech-stack-light.svg" width="100%" alt="技术栈：Python、TypeScript、Go、FastAPI、TensorFlow、OpenAI、Google、React、Tailwind CSS、Git、Docker。关注自适应学习、多智能体协作与图神经网络。">
+  </picture>
+</p>
+
+<br>
+
+<!-- 04 · GitHub 贡献图贪吃蛇动画 -->
+<a id="github-activity"></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/section-activity-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/section-activity-light.svg">
+    <img src="assets/ui/zh/section-activity-light.svg" width="100%" alt="04 GitHub 动态">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maxwell-orange/maxwell-orange/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maxwell-orange/maxwell-orange/output/github-snake.svg">
+    <img alt="贪吃蛇动画逐格展示我的 GitHub 贡献记录" src="https://raw.githubusercontent.com/maxwell-orange/maxwell-orange/output/github-snake.svg" width="100%">
+  </picture>
+</p>
+
+<br>
+
+<!-- 杂志封底 Colophon -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/footer-light.svg">
+    <img src="assets/ui/zh/footer-light.svg" width="100%" alt="孙逸诚 · maxwell-orange — 做有温度的 AI 工具，也度量它是否真的帮上了忙。">
+  </picture>
+</p>

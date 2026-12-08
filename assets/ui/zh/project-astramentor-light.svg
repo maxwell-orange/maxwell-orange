@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="268" viewBox="0 0 422 268" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">AstraMentor — 发起人 · 个性化 AI 编程导师</title>
+  <desc id="d">将学习目标拆解为带先后依赖的知识图谱，支持每个节点追问与测验，结合过往作答动态调整讲解并保存进度。</desc>
+  <rect x="0.5" y="0.5" width="421" height="267" rx="14" fill="#FDF7ED" stroke="#E7DCCB"/>
+  <rect x="24" y="22" width="36" height="36" rx="9" fill="#FDEBD6" stroke="#F5C496"/>
+  <g transform="translate(22 21)">
+    <path d="M8 16q6-2.5 11.5 1.8v12.5q-5.5-4.3-11.5-2.6Zm24 0q-6-2.5-11.5 1.8v12.5q5.5-4.3 11.5-2.6Z" fill="#1D1916"/>
+    <path d="m20 5.5 1.5 3.8L25.3 11l-3.8 1.5L20 16.3l-1.5-3.8L14.7 11l3.8-1.7Z" fill="#EA580C"/>
+  </g>
+  <rect x="281.8" y="26" width="116.2" height="22" rx="11.0" fill="#F4E9D8" stroke="#E7DCCB" stroke-width="1"/>
+  <text x="339.9" y="40.8" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" fill="#7C7267">发起人 · 核心开发</text>
+
+  <text x="24" y="88" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1D1916" letter-spacing="-0.3">AstraMentor</text>
+  <text x="24" y="109" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#C2410C">个性化 AI 编程导师</text>
+
+  <text x="24" y="135" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#4A433B">带学习者从「我想学什么」走到「下一步该学什么」。</text>
+  <text x="24" y="154" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#4A433B">将目标拆成带依赖的知识图谱，支持随时追问与测验，</text>
+  <text x="24" y="173" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#4A433B">结合过往表现动态调整讲解，并在跨会话间保存进度。</text>
+
+  <rect x="24" y="188" width="76.2" height="23" rx="11.5" fill="#F4E9D8" stroke="#E7DCCB" stroke-width="1"/>
+  <text x="62.1" y="203.4" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#4A4138">自适应学习</text>
+  <rect x="107.2" y="188" width="64.9" height="23" rx="11.5" fill="#F4E9D8" stroke="#E7DCCB" stroke-width="1"/>
+  <text x="139.7" y="203.4" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#4A4138">知识图谱</text>
+  <rect x="179.10000000000002" y="188" width="83.7" height="23" rx="11.5" fill="#F4E9D8" stroke="#E7DCCB" stroke-width="1"/>
+  <text x="221.0" y="203.4" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#4A4138">AI 编程导师</text>
+
+  <line x1="24" y1="226" x2="398" y2="226" stroke="#E7DCCB" stroke-width="1"/>
+  <text x="24" y="248" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#7C7267">maxwell-orange/AstraMentor-v1</text>
+  <text x="398" y="248" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C2410C">查看仓库 ↗</text>
+</svg>

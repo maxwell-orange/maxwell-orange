@@ -1,3 +1,8 @@
+<!-- 顶部语言切换入口 -->
+<p align="right">
+  <sub><b>English</b> &nbsp;|&nbsp; <a href="./README.zh-CN.md">简体中文</a></sub>
+</p>
+
 <!-- 封面主视觉：支持亮色暖纸与暗色深炭版画自动切换 -->
 <p align="center">
   <picture>
@@ -16,7 +21,7 @@
   </picture>
 </p>
 
-<!-- 极简杂志目录导航 -->
+<!-- 极简杂志目录导航与中文版快速切换 -->
 <p align="center">
   <a href="#selected-work"><b>01</b> Selected Work</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -25,6 +30,8 @@
   <a href="#tech-stack"><b>03</b> Tech Stack</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#github-activity"><b>04</b> Activity</a>
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <a href="./README.zh-CN.md">简体中文 ↗</a>
 </p>
 
 <br>

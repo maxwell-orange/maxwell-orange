@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="58" viewBox="0 0 860 58" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">孙逸诚 — 封底</title>
+  <desc id="d">做有温度的 AI 工具，也度量它是否真的帮上了忙。</desc>
+  <rect x="0.5" y="0.5" width="859" height="57" rx="14" fill="#FDF7ED" stroke="#E7DCCB"/>
+  <g transform="translate(24 16)">
+    <circle cx="11" cy="13" r="9" stroke="#EA580C" stroke-width="2.2" fill="none"/>
+    <circle cx="22" cy="13" r="7" stroke="#1D1916" stroke-width="1.8" fill="none" opacity="0.75"/>
+  </g>
+  <text x="64" y="33.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1D1916">孙逸诚</text>
+  <text x="114" y="33.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#7C7267">· maxwell-orange</text>
+  <text x="836" y="33.5" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#7C7267">做有温度的 AI 工具，也度量它是否真的帮上了忙。</text>
+</svg>

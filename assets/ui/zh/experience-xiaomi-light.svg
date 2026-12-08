@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="212" viewBox="0 0 860 212" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">工作经历 — 小米 · 小爱 Plus 产品经理实习</title>
+  <desc id="d">评测与数据组（2026.06 – 2026.10），负责 IoT 自动打分规则设计与优化以及模拟用户多轮对话评测。</desc>
+  <rect x="0.5" y="0.5" width="859" height="211" rx="14" fill="#FDF7ED" stroke="#E7DCCB"/>
+
+  <g transform="translate(28 24) scale(1.55)" fill="#FF6900">
+    <path d="M12 0C8.016 0 4.756.255 2.493 2.516.23 4.776 0 8.033 0 12.012c0 3.98.23 7.235 2.494 9.497C4.757 23.77 8.017 24 12 24c3.983 0 7.243-.23 9.506-2.491C23.77 19.247 24 15.99 24 12.012c0-3.984-.233-7.243-2.502-9.504C19.234.252 15.978 0 12 0zM4.906 7.405h5.624c1.47 0 3.007.068 3.764.827.746.746.827 2.233.83 3.676v4.54a.15.15 0 0 1-.152.147h-1.947a.15.15 0 0 1-.152-.148V11.83c-.002-.806-.048-1.634-.464-2.051-.358-.36-1.026-.441-1.72-.458H7.158a.15.15 0 0 0-.151.147v6.98a.15.15 0 0 1-.152.148H4.906a.15.15 0 0 1-.15-.148V7.554a.15.15 0 0 1 .15-.149zm12.131 0h1.949a.15.15 0 0 1 .15.15v8.892a.15.15 0 0 1-.15.148h-1.949a.15.15 0 0 1-.151-.148V7.554a.15.15 0 0 1 .151-.149zM8.92 10.948h2.046c.083 0 .15.066.15.147v5.352a.15.15 0 0 1-.15.148H8.92a.15.15 0 0 1-.152-.148v-5.352a.15.15 0 0 1 .152-.147Z"/>
+  </g>
+  <text x="78" y="48" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1D1916">小米 · 小爱 Plus</text>
+  <rect x="250" y="28" width="91.9" height="24" rx="12.0" fill="#FDEBD6" stroke="#F5C496" stroke-width="1"/>
+  <text x="295.9" y="44.0" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.2" font-weight="500" fill="#C2410C">产品经理实习</text>
+  <text x="78" y="68" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#7C7267">评测与数据组</text>
+  <rect x="698.6" y="28" width="133.4" height="24" rx="12.0" fill="#F4E9D8" stroke="#E7DCCB" stroke-width="1"/>
+  <text x="765.3" y="43.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#7C7267">2026.06 – 2026.10</text>
+
+  <line x1="28" y1="84" x2="832" y2="84" stroke="#E7DCCB" stroke-width="1"/>
+
+  <!-- 左栏：设备形态与隐式意图打分 -->
+  <rect x="28" y="102" width="26" height="26" rx="7" fill="#FDEBD6" stroke="#F5C496"/>
+  <rect x="33.5" y="109" width="9" height="12" rx="1.5" stroke="#EA580C" stroke-width="1.6" fill="none"/>
+  <path d="M46 111.5v7M49 113.5v3" stroke="#EA580C" stroke-width="1.6" stroke-linecap="round"/>
+
+  <text x="64" y="119.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D1916">设备差异与隐式意图打分规则</text>
+  <text x="28" y="147" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#4A433B">有屏音箱可以展示结果，无屏音箱需要用声音交代清楚。</text>
+  <text x="28" y="167" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#4A433B">负责 IoT 自动打分规则设计与优化，将不同设备形态差异</text>
+  <text x="28" y="187" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#4A433B">与用户的间接隐含表达纳入自动化判分条件。</text>
+
+  <line x1="430" y1="100" x2="430" y2="192" stroke="#E7DCCB" stroke-width="1"/>
+
+  <!-- 右栏：多轮对话模拟评测 -->
+  <rect x="454" y="102" width="26" height="26" rx="7" fill="#FDEBD6" stroke="#F5C496"/>
+  <circle cx="462" cy="112" r="2.3" fill="#EA580C"/>
+  <circle cx="472" cy="118" r="2.3" fill="#1D1916"/>
+  <path d="M464.5 113.5 L469.5 116.5" stroke="#EA580C" stroke-width="1.5"/>
+
+  <text x="490" y="119.5" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1D1916">模拟用户多轮对话评测</text>
+  <text x="454" y="147" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#4A433B">构建并运行模拟用户多轮对话实验，在真实复杂交互中</text>
+  <text x="454" y="167" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#4A433B">系统检验小爱助手能否准确记住前文上下文，并稳定</text>
+  <text x="454" y="187" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#4A433B">推进对话、完成端到端任务闭环。</text>
+</svg>
