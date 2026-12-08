@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="216" viewBox="0 0 860 216" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Yicheng Sun — AI Products &amp; Evaluation</title>
+  <desc id="d">I build AI tools and design ways to test them. How can we tell when the system actually helped the person using it?</desc>
+  <rect x="0.5" y="0.5" width="859" height="215" rx="14" fill="#171513" stroke="#2E2924"/>
+  <!-- 顶部杂志刊头眉标 -->
+  <circle cx="34" cy="30" r="4.5" fill="#FF7A29"/>
+  <text x="48" y="34" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#FF9A57" letter-spacing="0.9">AI PRODUCTS &amp; EVALUATION</text>
+  <text x="832" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8F867B" letter-spacing="0.6">YICHENG SUN · 孙逸诚</text>
+  <line x1="28" y1="48" x2="832" y2="48" stroke="#2E2924" stroke-width="1"/>
+
+  <!-- 核心宣言与橘色强调引语 -->
+  <rect x="28" y="65" width="3.5" height="58" rx="1.75" fill="#FF7A29"/>
+  <text x="46" y="83" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" fill="#C7BEB2">I&apos;m Yicheng. I build AI tools and design ways to test them—from voice assistants to coding tutors.</text>
+  <text x="46" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F5EEE3">“How can we tell when the system actually helped the person using it?”</text>
+
+  <!-- 底部 4 列实绩锚点带 -->
+  <line x1="28" y1="140" x2="832" y2="140" stroke="#2E2924" stroke-width="1"/>
+  <text x="28" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#FF7A29">838</text>
+  <text x="28" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8F867B">Active Users · Echo Tavern</text>
+  <line x1="214" y1="150" x2="214" y2="196" stroke="#2E2924" stroke-width="1"/>
+  <text x="232" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F5EEE3">#2 Silver</text>
+  <text x="232" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8F867B">Zhihu × Second Me A2A</text>
+  <line x1="418" y1="150" x2="418" y2="196" stroke="#2E2924" stroke-width="1"/>
+  <text x="436" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F5EEE3">Core</text>
+  <text x="436" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8F867B">context-mode · Cursor</text>
+  <line x1="622" y1="150" x2="622" y2="196" stroke="#2E2924" stroke-width="1"/>
+  <text x="640" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F5EEE3">PM Intern</text>
+  <text x="640" y="192" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#8F867B">Xiaomi · XiaoAI Eval</text>
+</svg>

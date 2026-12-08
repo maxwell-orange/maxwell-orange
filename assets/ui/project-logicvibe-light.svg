@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="216" viewBox="0 0 860 216" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">LogicVibe — Visual programming prototype</title>
+  <desc id="d">Draw a flow and write rules like &#x27;admins only&#x27; beside arrows; LogicVibe sends sketch and graph connections to generate matching code.</desc>
+  <rect x="0.5" y="0.5" width="859" height="215" rx="14" fill="#FDF7ED" stroke="#E7DCCB"/>
+
+  <!-- 左侧流程节点徽标 -->
+  <rect x="28" y="22" width="36" height="36" rx="9" fill="#FDEBD6" stroke="#F5C496"/>
+  <g transform="translate(26 20)">
+    <path d="M13 13h10a4 4 0 0 1 4 4v9" stroke="#1D1916" stroke-width="2.2" fill="none"/>
+    <rect x="7" y="8" width="12" height="10" rx="2.5" fill="#EA580C"/>
+    <path d="m27 20 6 6-6 6-6-6Z" fill="#1D1916"/>
+  </g>
+  <rect x="74" y="29" width="194.4" height="22" rx="11.0" fill="#F4E9D8" stroke="#E7DCCB" stroke-width="1"/>
+  <text x="171.2" y="43.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#7C7267" letter-spacing="0.4">VISUAL PROGRAMMING PROTOTYPE</text>
+
+  <text x="28" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1D1916" letter-spacing="-0.3">LogicVibe</text>
+  <text x="28" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" fill="#4A433B">Draw a flow, then write &quot;admins only&quot; beside an arrow.</text>
+  <text x="28" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" fill="#4A433B">Gives the model both the sketch and its graph connections</text>
+  <text x="28" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.2" fill="#4A433B">so it resolves which step the rule applies to and outputs code.</text>
+
+  <rect x="28" y="170" width="106.2" height="23" rx="11.5" fill="#F4E9D8" stroke="#E7DCCB" stroke-width="1"/>
+  <text x="81.1" y="185.3" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#4A4138">Sketch-to-Code</text>
+  <rect x="141.2" y="170" width="124.7" height="23" rx="11.5" fill="#F4E9D8" stroke="#E7DCCB" stroke-width="1"/>
+  <text x="203.5" y="185.3" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#4A4138">Graph Connections</text>
+  <rect x="272.9" y="170" width="93.9" height="23" rx="11.5" fill="#F4E9D8" stroke="#E7DCCB" stroke-width="1"/>
+  <text x="319.8" y="185.3" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#4A4138">Rule Binding</text>
+  <text x="462" y="186" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#C2410C">Explore ↗</text>
+
+  <!-- 右侧可视化原理微缩画板 -->
+  <rect x="484" y="20" width="356" height="176" rx="11" fill="#F6ECDC" stroke="#E7DCCB"/>
+  <g opacity="0.65">
+    <circle cx="500" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="500" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="500" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="500" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="500" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="500" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="500" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="500" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="500" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="518" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="518" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="518" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="518" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="518" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="518" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="518" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="518" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="518" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="536" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="536" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="536" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="536" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="536" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="536" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="536" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="536" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="536" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="554" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="554" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="554" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="554" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="554" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="554" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="554" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="554" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="554" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="572" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="572" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="572" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="572" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="572" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="572" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="572" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="572" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="572" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="590" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="590" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="590" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="590" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="590" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="590" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="590" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="590" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="590" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="608" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="608" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="608" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="608" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="608" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="608" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="608" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="608" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="608" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="626" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="626" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="626" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="626" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="626" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="626" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="626" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="626" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="626" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="644" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="644" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="644" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="644" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="644" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="644" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="644" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="644" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="644" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="662" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="662" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="662" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="662" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="662" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="662" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="662" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="662" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="662" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="680" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="680" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="680" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="680" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="680" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="680" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="680" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="680" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="680" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="698" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="698" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="698" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="698" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="698" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="698" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="698" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="698" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="698" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="716" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="716" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="716" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="716" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="716" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="716" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="716" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="716" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="716" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="734" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="734" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="734" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="734" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="734" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="734" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="734" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="734" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="734" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="752" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="752" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="752" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="752" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="752" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="752" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="752" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="752" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="752" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="770" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="770" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="770" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="770" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="770" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="770" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="770" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="770" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="770" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="788" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="788" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="788" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="788" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="788" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="788" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="788" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="788" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="788" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="806" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="806" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="806" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="806" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="806" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="806" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="806" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="806" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="806" cy="178" r="1" fill="#DFCBB2"/>
+    <circle cx="824" cy="34" r="1" fill="#DFCBB2"/>
+    <circle cx="824" cy="52" r="1" fill="#DFCBB2"/>
+    <circle cx="824" cy="70" r="1" fill="#DFCBB2"/>
+    <circle cx="824" cy="88" r="1" fill="#DFCBB2"/>
+    <circle cx="824" cy="106" r="1" fill="#DFCBB2"/>
+    <circle cx="824" cy="124" r="1" fill="#DFCBB2"/>
+    <circle cx="824" cy="142" r="1" fill="#DFCBB2"/>
+    <circle cx="824" cy="160" r="1" fill="#DFCBB2"/>
+    <circle cx="824" cy="178" r="1" fill="#DFCBB2"/>
+  </g>
+
+  <!-- 顶部流程图：Request -> ("admins only") -> Action -->
+  <rect x="504" y="54" width="84" height="34" rx="8" fill="#FFFBF4" stroke="#D9C7AE" stroke-width="1.2"/>
+  <text x="546" y="75" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1D1916">Request</text>
+
+  <!-- 带橘色批注气泡的连接箭头 -->
+  <line x1="588" y1="71" x2="722" y2="71" stroke="#EA580C" stroke-width="2" stroke-dasharray="4 3"/>
+  <path d="M716 66 L725 71 L716 76" stroke="#EA580C" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 箭头旁手写式批注标签 "admins only" -->
+  <rect x="605" y="34" width="98" height="24" rx="12" fill="#EA580C"/>
+  <text x="654" y="50" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#FFFFFF">&quot;admins only&quot;</text>
+  <path d="M654 58 L654 67" stroke="#EA580C" stroke-width="1.5"/>
+
+  <rect x="728" y="54" width="92" height="34" rx="8" fill="#FFFBF4" stroke="#D9C7AE" stroke-width="1.2"/>
+  <text x="774" y="75" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#1D1916">Endpoint</text>
+
+  <!-- 向下映射小箭头 -->
+  <path d="M662 96 L662 110 M657 106 L662 111 L667 106" stroke="#7C7267" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 下方生成代码微缩窗口 -->
+  <rect x="504" y="118" width="316" height="62" rx="8" fill="#221E1A" stroke="#36302A"/>
+  <circle cx="519" cy="131" r="3" fill="#EA580C"/>
+  <circle cx="529" cy="131" r="3" fill="#8F867B" opacity="0.6"/>
+  <circle cx="539" cy="131" r="3" fill="#8F867B" opacity="0.35"/>
+  <text x="554" y="134.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" fill="#9E9386">// bound from sketch edge</text>
+  <text x="518" y="155" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#FF944D">if <tspan fill="#F5EEE3">not user.is_admin:</tspan></text>
+  <text x="534" y="171" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#FF944D">raise <tspan fill="#F5EEE3">HTTPException(</tspan><tspan fill="#FF944D">403</tspan><tspan fill="#F5EEE3">)</tspan></text>
+</svg>

@@ -4,7 +4,13 @@ on:
   # 每天 UTC 时间 0 点自动运行
   schedule:
     - cron: "0 0 * * *"
-  # 支持手动触发（第一次需要手动跑一次生成文件）
+  # 修改配色或工作流配置推送到 main 时自动重新生成
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+  # 支持手动触发
   workflow_dispatch:
 
 # NOTE: 必须显式声明写权限，否则 Action 推送到 output 分支时会 git exit 128
@@ -17,13 +23,13 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate snake animation (light + dark)
+      - name: Generate snake animation (custom warm tangerine light + dark)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?palette=github-light&color_snake=#EA580C&color_dots=#F4ECDF,#FAD7B0,#F6A560,#EC7325,#C2410C
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#FF7A29&color_dots=#211D1A,#4D250E,#8C3D12,#D95B16,#FF8533
 
       - name: Push output to `output` branch
         uses: crazy-max/ghaction-github-pages@v4
