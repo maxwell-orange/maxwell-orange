@@ -36,7 +36,7 @@
 
 <br>
 
-<!-- 01 · 代表作（1 全宽旗舰 + 2 并排核心工程 + 1 全宽可视化原型） -->
+<!-- 01 · 代表作（全宽旗舰、两组并排项目、全宽可视化原型） -->
 <a id="selected-work"></a>
 <p align="center">
   <picture>
@@ -54,6 +54,19 @@
       <img src="assets/ui/project-echo-tavern-light.svg" width="100%" alt="Echo Tavern — Solo developer · Zhihu × Second Me Global A2A Hackathon. 838 active users, Best A2A Application Silver (#2 overall), Zhihu Users' Choice Award.">
     </picture>
   </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/maxwell-orange/benchhub"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/project-benchhub-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/project-benchhub-light.svg">
+    <img src="assets/ui/project-benchhub-light.svg" width="49.2%" alt="BenchHub — Compare model scores and trace them to the original report, benchmark version, and tool settings.">
+  </picture></a>
+  <a href="https://github.com/maxwell-orange/Easy-Bench"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/project-easy-bench-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/project-easy-bench-light.svg">
+    <img src="assets/ui/project-easy-bench-light.svg" width="49.2%" alt="Easy-Bench — A free, 21-chapter course on LLM evaluation, from eight blind comparisons to a complete report.">
+  </picture></a>
 </p>
 
 <p align="center">

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="268" viewBox="0 0 422 268" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">Easy-Bench — Hands-on LLM evaluation</title>
+  <desc id="d">A free, 21-chapter course on LLM evaluation, from eight blind comparisons to a complete report.</desc>
+  <rect x="0.5" y="0.5" width="421" height="267" rx="14" fill="#171513" stroke="#2E2924"/>
+  <rect x="24" y="22" width="36" height="36" rx="9" fill="#2E1C10" stroke="#6B3616"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="33" y="29" width="18" height="23" rx="3" fill="#F5EEE3"/>
+    <rect x="38" y="27" width="8" height="5" rx="1.5" fill="#FF7A29" stroke="#2E1C10"/>
+    <path d="m37.5 40 3 3 6-6" stroke="#171513" stroke-width="2.4"/>
+    <path d="M38 47h8" stroke="#FF7A29" stroke-width="2"/>
+  </g>
+  <rect x="299" y="26" width="99" height="22" rx="11" fill="#26221E" stroke="#2E2924"/>
+  <text x="348.5" y="40.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#8F867B" letter-spacing="0.4">FREE COURSE</text>
+
+  <text x="24" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#F5EEE3" letter-spacing="-0.3">Easy-Bench</text>
+  <text x="24" y="109" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#FF9A57">Hands-on LLM evaluation</text>
+
+  <text x="24" y="133" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#C7BEB2">Start with eight blind comparisons of two library assistants.</text>
+  <text x="24" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#C7BEB2">Then write a scoring rubric, design test cases, and turn</text>
+  <text x="24" y="171" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#C7BEB2">your results into an evaluation report.</text>
+
+  <rect x="24" y="188" width="87" height="23" rx="11.5" fill="#26221E" stroke="#2E2924"/>
+  <text x="67.5" y="203.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D6CEC3">21 chapters</text>
+  <rect x="118" y="188" width="117" height="23" rx="11.5" fill="#26221E" stroke="#2E2924"/>
+  <text x="176.5" y="203.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D6CEC3">Interactive labs</text>
+  <rect x="242" y="188" width="99" height="23" rx="11.5" fill="#26221E" stroke="#2E2924"/>
+  <text x="291.5" y="203.4" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#D6CEC3">No API needed</text>
+
+  <line x1="24" y1="226" x2="398" y2="226" stroke="#2E2924"/>
+  <text x="24" y="248" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8F867B">maxwell-orange/Easy-Bench</text>
+  <text x="398" y="248" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#FF9A57">Repository ↗</text>
+</svg>

@@ -36,7 +36,7 @@
 
 <br>
 
-<!-- 01 · 代表作（1 全宽旗舰 + 2 并排核心工程 + 1 全宽可视化原型） -->
+<!-- 01 · 代表作（全宽旗舰、两组并排项目、全宽可视化原型） -->
 <a id="selected-work"></a>
 <p align="center">
   <picture>
@@ -54,6 +54,19 @@
       <img src="assets/ui/zh/project-echo-tavern-light.svg" width="100%" alt="回音酒馆 · Echo Tavern — 独立开发 · 知乎 × Second Me 全球 A2A 黑客松，838 位活跃用户，获最佳 A2A 应用奖银奖（总排名第二）及知乎用户选择奖。">
     </picture>
   </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/maxwell-orange/benchhub"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/project-benchhub-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/project-benchhub-light.svg">
+    <img src="assets/ui/zh/project-benchhub-light.svg" width="49.2%" alt="BenchHub — 查找基准和模型成绩，回到报告原表核对题集版本、工具权限和测试条件。">
+  </picture></a>
+  <a href="https://github.com/maxwell-orange/Easy-Bench"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/project-easy-bench-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/project-easy-bench-light.svg">
+    <img src="assets/ui/zh/project-easy-bench-light.svg" width="49.2%" alt="Easy-Bench — 从 8 道盲评题入门，学习设计题目、制定评分标准和撰写模型评测报告。">
+  </picture></a>
 </p>
 
 <p align="center">

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="268" viewBox="0 0 422 268" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">BenchHub — AI 评测资料检索与模型对比</title>
+  <desc id="d">查找基准和模型成绩，回到报告原表核对题集版本、工具权限和测试条件。</desc>
+  <rect x="0.5" y="0.5" width="421" height="267" rx="14" fill="#FDF7ED" stroke="#E7DCCB"/>
+  <rect x="24" y="22" width="36" height="36" rx="9" fill="#FDEBD6" stroke="#F5C496"/>
+  <g stroke="#1D1916" stroke-width="2.2" stroke-linecap="round">
+    <circle cx="40" cy="38" r="9"/>
+    <path d="m47 45 6 6"/>
+    <path d="M36 41v-3m4 3v-7m4 7v-5" stroke="#EA580C"/>
+  </g>
+  <rect x="322" y="26" width="76" height="22" rx="11" fill="#F4E9D8" stroke="#E7DCCB"/>
+  <text x="360" y="40.5" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#7C7267" letter-spacing="0.4">中文社区</text>
+
+  <text x="24" y="88" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#1D1916" letter-spacing="-0.3">BenchHub</text>
+  <text x="24" y="109" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#C2410C">AI 评测资料检索与模型对比</text>
+
+  <text x="24" y="135" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#4A433B">如果只有一个模型能联网搜索，两个分数还能直接比吗？</text>
+  <text x="24" y="154" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#4A433B">在 BenchHub 查找基准和模型成绩，回到报告原表，</text>
+  <text x="24" y="173" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.8" fill="#4A433B">核对题集版本、工具权限和测试条件。</text>
+
+  <rect x="24" y="188" width="66" height="23" rx="11.5" fill="#F4E9D8" stroke="#E7DCCB"/>
+  <text x="57" y="203.4" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#4A4138">基准检索</text>
+  <rect x="97" y="188" width="66" height="23" rx="11.5" fill="#F4E9D8" stroke="#E7DCCB"/>
+  <text x="130" y="203.4" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#4A4138">模型对比</text>
+  <rect x="170" y="188" width="66" height="23" rx="11.5" fill="#F4E9D8" stroke="#E7DCCB"/>
+  <text x="203" y="203.4" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#4A4138">原表核验</text>
+
+  <line x1="24" y1="226" x2="398" y2="226" stroke="#E7DCCB"/>
+  <text x="24" y="248" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#7C7267">maxwell-orange/benchhub</text>
+  <text x="398" y="248" text-anchor="end" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C2410C">查看仓库 ↗</text>
+</svg>
