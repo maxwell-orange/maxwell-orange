@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="222" viewBox="0 0 860 222" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">vLLM — GPU 算子性能与数值正确性</title>
+  <desc id="d">vLLM 开源贡献者，在 Blackwell SM120 上关注 GPU 算子性能与数值正确性。可用 RTX 5090 协助复现问题和验证修复。</desc>
+  <defs>
+    <g id="fan">
+      <circle r="24" fill="#211E1B" stroke="#796C60" stroke-width="1.5"/>
+      <path id="blade" d="M-2-6Q-13-12-9-18Q-4-21 2-20Q-3-15 2-6Z" fill="#AFA396"/>
+      <use href="#blade" transform="rotate(45)"/>
+      <use href="#blade" transform="rotate(90)"/>
+      <use href="#blade" transform="rotate(135)"/>
+      <use href="#blade" transform="rotate(180)"/>
+      <use href="#blade" transform="rotate(225)"/>
+      <use href="#blade" transform="rotate(270)"/>
+      <use href="#blade" transform="rotate(315)"/>
+      <circle r="5" fill="#EA580C"/>
+    </g>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="221" rx="14" fill="#FDF7ED" stroke="#E7DCCB"/>
+  <rect x="28" y="22" width="36" height="36" rx="9" fill="#FDEBD6" stroke="#F5C496"/>
+  <g stroke="#1D1916" stroke-width="1.8" stroke-linecap="round">
+    <rect x="36" y="30" width="20" height="20" rx="4"/>
+    <path d="M41 26v4m5-4v4m5-4v4M41 50v4m5-4v4m5-4v4M32 35h4m-4 5h4m-4 5h4m20-10h4m-4 5h4m-4 5h4"/>
+    <rect x="41" y="35" width="10" height="10" rx="2" stroke="none" fill="#EA580C"/>
+  </g>
+  <rect x="75" y="29" width="96" height="22" rx="11" fill="#F4E9D8" stroke="#E7DCCB"/>
+  <text x="123" y="44" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.4" fill="#4A4138">开源贡献者</text>
+  <text x="28" y="91" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.4" fill="#1D1916">vLLM</text>
+  <text x="28" y="115" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#C2410C">GPU 算子性能与数值正确性</text>
+  <g font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#4A433B">
+    <text x="28" y="140">我在 RTX 5090 上复现推理问题，为修复方案编写回归测试。</text>
+    <text x="28" y="160">例如，Mamba 的 Triton 实现会把很小的时间步舍入为零。</text>
+    <text x="28" y="180">我提交了用 log1p 保留这些数值的修复方案。</text>
+  </g>
+  <text x="28" y="205" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#C2410C">查看我的 vLLM 拉取请求 ↗</text>
+
+  <rect x="526" y="18" width="314" height="186" rx="12" fill="#F6ECDC" stroke="#E7DCCB"/>
+  <g transform="translate(610 44)">
+    <path d="M-6-3h7v74" stroke="#7C7267" stroke-width="3" stroke-linecap="round"/>
+    <rect x="14" y="58" width="72" height="8" rx="1" fill="#EA580C"/>
+    <rect x="90" y="58" width="13" height="8" rx="1" fill="#EA580C"/>
+    <rect x="1" y="0" width="148" height="61" rx="7" fill="#302C28" stroke="#75685B" stroke-width="1.5"/>
+    <path d="M53 2h39L56 59H17Z" fill="#453D35"/>
+    <path d="M95 2 57 59" stroke="#EA580C" stroke-width="2.5"/>
+    <use href="#fan" x="35" y="30"/>
+    <use href="#fan" x="114" y="30"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="683" y="141" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1D1916">RTX 5090</text>
+    <text x="683" y="161" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#4A433B">Blackwell · SM120</text>
+    <text x="683" y="185" font-family="'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#C2410C">可协助复现问题和验证修复</text>
+  </g>
+</svg>

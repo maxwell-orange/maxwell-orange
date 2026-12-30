@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="222" viewBox="0 0 860 222" fill="none" role="img" aria-labelledby="t d">
+  <title id="t">vLLM — GPU kernel performance &amp; numerical correctness</title>
+  <desc id="d">vLLM contributor working on GPU kernel performance and numerical correctness on Blackwell SM120. RTX 5090 available for testing.</desc>
+  <defs>
+    <g id="fan">
+      <circle r="24" fill="#211E1B" stroke="#796C60" stroke-width="1.5"/>
+      <path id="blade" d="M-2-6Q-13-12-9-18Q-4-21 2-20Q-3-15 2-6Z" fill="#AFA396"/>
+      <use href="#blade" transform="rotate(45)"/>
+      <use href="#blade" transform="rotate(90)"/>
+      <use href="#blade" transform="rotate(135)"/>
+      <use href="#blade" transform="rotate(180)"/>
+      <use href="#blade" transform="rotate(225)"/>
+      <use href="#blade" transform="rotate(270)"/>
+      <use href="#blade" transform="rotate(315)"/>
+      <circle r="5" fill="#FF7A29"/>
+    </g>
+  </defs>
+  <rect x="0.5" y="0.5" width="859" height="221" rx="14" fill="#171513" stroke="#2E2924"/>
+  <rect x="28" y="22" width="36" height="36" rx="9" fill="#2E1C10" stroke="#6B3616"/>
+  <g stroke="#F5EEE3" stroke-width="1.8" stroke-linecap="round">
+    <rect x="36" y="30" width="20" height="20" rx="4"/>
+    <path d="M41 26v4m5-4v4m5-4v4M41 50v4m5-4v4m5-4v4M32 35h4m-4 5h4m-4 5h4m20-10h4m-4 5h4m-4 5h4"/>
+    <rect x="41" y="35" width="10" height="10" rx="2" stroke="none" fill="#FF7A29"/>
+  </g>
+  <rect x="75" y="29" width="178" height="22" rx="11" fill="#26221E" stroke="#2E2924"/>
+  <text x="164" y="44" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#D6CEC3">OPEN SOURCE CONTRIBUTOR</text>
+  <text x="28" y="91" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="-0.4" fill="#F5EEE3">vLLM</text>
+  <text x="28" y="115" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#FF9A57">GPU kernel performance &amp; numerical correctness</text>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#C7BEB2">
+    <text x="28" y="140">I test inference kernels on Blackwell. In Mamba’s Triton kernel,</text>
+    <text x="28" y="160">I found that tiny time steps could round to zero. I proposed using</text>
+    <text x="28" y="180">log1p to preserve them and added a regression test.</text>
+  </g>
+  <text x="28" y="205" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FF9A57">View my vLLM pull requests ↗</text>
+
+  <rect x="526" y="18" width="314" height="186" rx="12" fill="#1F1C19" stroke="#2E2924"/>
+  <g transform="translate(610 44)">
+    <path d="M-6-3h7v74" stroke="#8F867B" stroke-width="3" stroke-linecap="round"/>
+    <rect x="14" y="58" width="72" height="8" rx="1" fill="#FF7A29"/>
+    <rect x="90" y="58" width="13" height="8" rx="1" fill="#FF7A29"/>
+    <rect x="1" y="0" width="148" height="61" rx="7" fill="#302C28" stroke="#75685B" stroke-width="1.5"/>
+    <path d="M53 2h39L56 59H17Z" fill="#453D35"/>
+    <path d="M95 2 57 59" stroke="#FF7A29" stroke-width="2.5"/>
+    <use href="#fan" x="35" y="30"/>
+    <use href="#fan" x="114" y="30"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="683" y="141" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#F5EEE3">RTX 5090</text>
+    <text x="683" y="161" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" fill="#C7BEB2">Blackwell · SM120</text>
+    <text x="683" y="185" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#FF9A57">Available for testing</text>
+  </g>
+</svg>

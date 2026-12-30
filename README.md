@@ -17,7 +17,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/ui/manifesto-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/ui/manifesto-light.svg">
-    <img src="assets/ui/manifesto-light.svg" width="100%" alt="AI Products & Evaluation — I'm Yicheng. I build AI tools and design ways to test them. How can we tell when the system actually helped the person using it?">
+    <img src="assets/ui/manifesto-light.svg" width="100%" alt="AI Products &amp; Evaluation — Yicheng Sun, vLLM contributor testing GPU kernels on an RTX 5090.">
   </picture>
 </p>
 
@@ -36,7 +36,7 @@
 
 <br>
 
-<!-- 01 · 代表作（全宽旗舰、两组并排项目、全宽可视化原型） -->
+<!-- 01 · 代表作 -->
 <a id="selected-work"></a>
 <p align="center">
   <picture>
@@ -44,6 +44,20 @@
     <source media="(prefers-color-scheme: light)" srcset="assets/ui/section-work-light.svg">
     <img src="assets/ui/section-work-light.svg" width="100%" alt="01 Selected Work">
   </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3Amaxwell-orange">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/ui/project-vllm-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/ui/project-vllm-light.svg">
+      <img src="assets/ui/project-vllm-light.svg" width="100%" alt="vLLM contributor working on GPU kernel performance and numerical correctness on Blackwell SM120. RTX 5090 available for testing.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub><a href="https://github.com/vllm-project/vllm/pull/78861">Mamba precision #78861 ↗</a> &nbsp;·&nbsp; <a href="https://github.com/vllm-project/vllm/pull/78852">Batched matmul #78852 ↗</a> &nbsp;·&nbsp; <a href="https://github.com/vllm-project/vllm/pull/79079">MXFP8 quantization #79079 ↗</a></sub>
 </p>
 
 <p align="center">

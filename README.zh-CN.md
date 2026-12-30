@@ -17,7 +17,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/manifesto-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/manifesto-light.svg">
-    <img src="assets/ui/zh/manifesto-light.svg" width="100%" alt="AI 产品与评测 — 你好，我是孙逸诚。我做 AI 产品，也为它们设计评测：怎么判断 AI 真的帮上了忙？">
+    <img src="assets/ui/zh/manifesto-light.svg" width="100%" alt="AI 产品与评测 — 孙逸诚，vLLM 开源贡献者，在 RTX 5090 上测试 GPU 算子。">
   </picture>
 </p>
 
@@ -36,7 +36,7 @@
 
 <br>
 
-<!-- 01 · 代表作（全宽旗舰、两组并排项目、全宽可视化原型） -->
+<!-- 01 · 代表作 -->
 <a id="selected-work"></a>
 <p align="center">
   <picture>
@@ -44,6 +44,20 @@
     <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/section-work-light.svg">
     <img src="assets/ui/zh/section-work-light.svg" width="100%" alt="01 代表作">
   </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3Amaxwell-orange">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/ui/zh/project-vllm-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/ui/zh/project-vllm-light.svg">
+      <img src="assets/ui/zh/project-vllm-light.svg" width="100%" alt="vLLM 开源贡献者，在 Blackwell SM120 上关注 GPU 算子性能与数值正确性。可用 RTX 5090 协助复现问题和验证修复。">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <sub><a href="https://github.com/vllm-project/vllm/pull/78861">Mamba 数值精度 #78861 ↗</a> &nbsp;·&nbsp; <a href="https://github.com/vllm-project/vllm/pull/78852">批量矩阵乘法 #78852 ↗</a> &nbsp;·&nbsp; <a href="https://github.com/vllm-project/vllm/pull/79079">MXFP8 量化 #79079 ↗</a></sub>
 </p>
 
 <p align="center">
