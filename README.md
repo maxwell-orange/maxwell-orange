@@ -46,6 +46,19 @@
   </picture>
 </p>
 
+<details>
+<summary>Browse all seven projects in plain text</summary>
+
+- [vLLM contributions](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3Amaxwell-orange) — I reproduce GPU kernel bugs on an RTX 5090 and write regression tests for proposed fixes.
+- [Echo Tavern](https://github.com/maxwell-orange/huiyin_bar) — Hear a creator’s past and present selves discuss a decision you’re facing.
+- [BenchHub](https://github.com/maxwell-orange/benchhub) — Trace model scores to their source tables and compare test conditions.
+- [Easy-Bench](https://github.com/maxwell-orange/Easy-Bench) — Learn to evaluate language models through blind comparisons and hands-on exercises.
+- [context-mode](https://github.com/mksglu/context-mode) — I built the Cursor integration so coding agents can retrieve relevant excerpts from long tool outputs.
+- [AstraMentor](https://github.com/maxwell-orange/AstraMentor-v1) — Follow a programming curriculum that adapts to your quiz results.
+- [LogicVibe](https://github.com/maxwell-orange/LogicVibe) — Turn a flowchart and notes on its arrows into code.
+
+</details>
+
 <p align="center">
   <a href="https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3Amaxwell-orange">
     <picture>
