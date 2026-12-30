@@ -46,6 +46,19 @@
   </picture>
 </p>
 
+<details>
+<summary>展开查看 7 个项目的纯文字介绍</summary>
+
+- [vLLM 开源贡献](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3Amaxwell-orange) — 我在 RTX 5090 上复现 GPU 算子问题，并为修复方案编写回归测试。
+- [回音酒馆](https://github.com/maxwell-orange/huiyin_bar) — 把你面临的选择带到圆桌上，听同一位创作者的「过去」和「现在」一起讨论。
+- [BenchHub](https://github.com/maxwell-orange/benchhub) — 从模型成绩追溯到报告原表，核对各次测试的条件。
+- [Easy-Bench](https://github.com/maxwell-orange/Easy-Bench) — 从盲评和互动练习入手，学习如何评测大语言模型。
+- [context-mode](https://github.com/mksglu/context-mode) — 我负责 Cursor 插件适配，让编程助手能从冗长的工具输出中按需检索片段。
+- [AstraMentor](https://github.com/maxwell-orange/AstraMentor-v1) — 编程导师根据测验表现调整学习路径和讲解方式。
+- [LogicVibe](https://github.com/maxwell-orange/LogicVibe) — 画出流程图，在箭头旁标注规则，再将草图转成代码。
+
+</details>
+
 <p align="center">
   <a href="https://github.com/vllm-project/vllm/pulls?q=is%3Apr+author%3Amaxwell-orange">
     <picture>
